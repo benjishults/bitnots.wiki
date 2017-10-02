@@ -11,7 +11,7 @@ Tests are passing which means it is proving theorems in propositional and first-
 1. Improve efficiency
 2. Improve effectiveness
 3. Cover induction
-4. Cover set theory
+4. Cover set theory2.  
 5. ...
 
 ### Services
