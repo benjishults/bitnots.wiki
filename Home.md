@@ -8,10 +8,16 @@ Tests are passing which means it is proving theorems in propositional and first-
 
 ### Prover
 
+Focusing on regression testing and measurement right now.
+
+Record each proof run and its results along with the details of the prover and configuration used.
+
+This will allow to track what versions and configurations are most effective on which problems.
+
 1. Improve efficiency
 2. Improve effectiveness
 3. Cover induction
-4. Cover set theory2.  
+4. Cover set theory  
 5. ...
 
 ### Services
